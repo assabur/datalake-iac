@@ -15,7 +15,7 @@ crash.*.log
 !*.tfvars.example
 
 # Copie locale pour la comparaison avant/après
-/datalake-iac/avant/
+/avant/
 
 # Données sources de l'exercice
 /sources/
