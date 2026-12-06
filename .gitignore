@@ -1,0 +1,21 @@
+# Fichiers macOS
+.DS_Store
+
+# Cache, état et plans Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Valeurs Terraform locales
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Copie locale pour la comparaison avant/après
+/datalake-iac/avant/
+
+# Données sources de l'exercice
+/sources/
